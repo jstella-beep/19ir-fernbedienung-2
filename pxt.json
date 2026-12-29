@@ -1,0 +1,38 @@
+{
+    "name": "19IR Fernbedienung #2",
+    "description": "",
+    "dependencies": {
+        "core": "*",
+        "microphone": "*",
+        "datalogger": "*",
+        "pxt-mecanum-robot-V2": "github:keyestudio2019/mecanum_robot_v2#f161a000ae13c11373ee2549d0a6147e103ff3cf",
+        "my-controller": "github:aorczyk/my-controller#v2.2.9"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "main.py"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "9.0.13",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "blocksprj",
+    "documentation": "/projects/servo-calibrator",
+    "yotta": {
+        "config": {
+            "microbit-dal": {
+                "bluetooth": {
+                    "event_service": 0
+                }
+            }
+        }
+    }
+}
