@@ -89,7 +89,7 @@ let direction = 0
 direction = 0
 irRemote.connectInfrared(DigitalPin.P0)
 mecanumRobotV2.setServo(90)
-car_speed = 30
+car_speed = 20
 let distance = 100
 mecanumRobotV2.state()
 Running = 0
